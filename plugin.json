@@ -1,0 +1,10 @@
+{
+  "name": "superpowers",
+  "version": "6.3.0",
+  "description": "Core skills library for coding agents: TDD, systematic debugging, collaboration patterns, and proven techniques.",
+  "author": {
+    "name": "Jesse Vincent"
+  },
+  "repository": "https://github.com/obra/superpowers",
+  "license": "MIT"
+}

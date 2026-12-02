@@ -16,6 +16,8 @@ Write implementation plans for an engineer who has not seen this codebase or thi
 **Save plans to:** `docs/superpowers/plans/YYYY-MM-DD-<feature-name>.md`
 - (User preferences for plan location override this default)
 
+**Prose standard:** Avoid negation-first reveals, significance designation, abstraction agency, deferred nouns, coy/thesis-shaped headers, aphoristic closers, straw-man knockdowns, fragment cadence, dressed metaphors, and label-first framing (see global `writing-standards` rules).
+
 ## Scope Check
 
 If the spec covers multiple independent subsystems, it should have been broken into sub-project specs during brainstorming. If it wasn't, suggest breaking this into separate plans — one per subsystem. Each plan should produce working, testable software on its own.
